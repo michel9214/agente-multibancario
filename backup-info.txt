@@ -1,0 +1,14 @@
+Backup date: 2027-01-02 05:30:01 UTC
+Source: homelab dockerhost (multibanco-db)
+Database size: 4697496 bytes
+Compressed size: 1005087 bytes
+Tables:
+  - public._prisma_migrations (
+  - public.balance_entries (
+  - public.banking_entities (
+  - public.commission_entries (
+  - public.movement_reasons (
+  - public.movements (
+  - public.pending_deliveries (
+  - public.shifts (
+  - public.users (
